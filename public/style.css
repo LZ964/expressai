@@ -1,0 +1,30 @@
+body {
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    font-family: 'Inter', -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container { max-width: 900px; margin: 50px auto; padding: 20px; }
+.card {
+    background: #141414;
+    border: 1px solid #222;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.8);
+}
+h1 { color: #fff; margin-bottom: 20px; }
+.gallery { display: flex; gap: 15px; margin: 20px 0; overflow-x: auto; }
+.gallery img { width: 200px; border-radius: 8px; border: 1px solid #333; }
+.description { background: #1c1c1c; padding: 20px; border-radius: 8px; margin: 20px 0; line-height: 1.5; }
+.price { font-size: 24px; color: #ff4747; font-weight: bold; margin-bottom: 25px; }
+.btn {
+    background: #ff4747;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    display: inline-block;
+}
+input { background: #1c1c1c; border: 1px solid #333; color: white; padding: 10px; border-radius: 4px; width: 60%; }

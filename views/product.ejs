@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/style.css">
+    <title><%= product.title %></title>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <a href="/" style="color: #666; text-decoration: none;">&larr; Retour</a>
+            <h1><%= product.title %></h1>
+            <div class="gallery">
+                <% product.images.forEach(img => { %><img src="<%= img %>"><% }) %>
+            </div>
+            <div class="description">
+                <strong>Description d'origine :</strong><br>
+                <%= product.original_description %>
+            </div>
+            <div class="price"><%= product.price %> USD</div>
+            <a href="<%= product.affiliate_link %>" class="btn">Obtenir le lien affilié</a>
+        </div>
+    </div>
+</body>
+</html>
